@@ -28,39 +28,31 @@ A computational simulation evaluating financial ruin, credit rationing, and info
 * **Credit Tiers:** Integrates formal credit caps ($\text{DSI} \le 40%$), kinship loans, and predatory lenders (*Gota a Gota*) carrying explicit coercion disutility ($\phi_{\text{coercion}}$).
 * **Key Finding (V3 vs. V4 Iteration):** Moving from a static entry barrier to a dynamic, per-period subscription charge ($C_{\text{elite}} = 25.0$) breaks the predatory debt trap. Exposure to *Gota a Gota* credit drops to statistical non-significance ($p = 0.36$), while participation share in transparent elite markets (`share_elite_access`) becomes the dominant driver of financial survival ($p < 0.005$, $\text{coef} = -5.12$).
 
-2. Custom Johansen-Juselius Cointegration Engine (/johansen-engine)
+### 2. Custom Johansen-Juselius Cointegration Engine (`/johansen-engine`)
 
 A ground-up implementation of the Johansen (1988, 1991) multivariate cointegration testing framework, developed to estimate and evaluate long-run equilibrium relationships in multivariate time-series systems without relying on black-box econometric wrappers.
 
-Mathematical Foundation: Implements the reduced-rank regression framework underlying Johansen's maximum-likelihood cointegration procedure, using residualized covariance matrices, canonical correlation analysis and generalized eigenvalue decomposition:
+**Mathematical Foundation:** Implements the reduced-rank regression framework underlying Johansen's maximum-likelihood cointegration procedure, using residualized covariance matrices, canonical correlation analysis, and generalized eigenvalue decomposition:
 
-[
+$$
 \left|\lambda S_{11}-S_{10}S_{00}^{-1}S_{01}\right|=0
-]
+$$
 
-Core Capabilities:
+**Core Capabilities:**
+* Constructs the VECM representation of a VAR system, including lagged first differences and lagged endogenous levels.
+* Implements the five conventional Johansen deterministic specifications, distinguishing restricted and unrestricted deterministic components.
+* Calculates the conventional likelihood-ratio Trace and Maximum Eigenvalue statistics.
+* Recovers canonical eigenvalues, cointegrating vectors, and adjustment coefficients.
+* Provides a Python implementation, alongside the project's legacy R implementation.
 
-Constructs the VECM representation of a VAR system, including lagged first differences and lagged endogenous levels.
+**Statistical Inference:** Currently includes Osterwald-Lenum (1992) 5% asymptotic critical values for the unrestricted-constant specification (Model III), for systems containing two to four endogenous variables. Additional deterministic specifications, significance levels, and response-surface approximations remain part of the development roadmap.
 
-Implements the five conventional Johansen deterministic specifications, distinguishing restricted and unrestricted deterministic components.
+**Intended Applications:** Investigation of long-run macroeconomic relationships, including Okun's Law, Phillips Curve dynamics, and other multivariate equilibrium relationships across different economic structures, including the United States, Colombia, and transitional economies.
 
-Calculates the conventional likelihood-ratio Trace and Maximum Eigenvalue statistics.
-
-Recovers canonical eigenvalues, cointegrating vectors and adjustment coefficients.
-
-Provides a Python implementation, alongside the project's legacy R implementation.
-
-Statistical Inference: Currently includes Osterwald-Lenum (1992) 5% asymptotic critical values for the unrestricted-constant specification (Model III), for systems containing two to four endogenous variables. Additional deterministic specifications, significance levels and response-surface approximations remain part of the development roadmap.
-
-Intended Applications: Investigation of long-run macroeconomic relationships, including Okun's Law, Phillips Curve dynamics and other multivariate equilibrium relationships across different economic structures, including the United States, Colombia and transitional economies.
-
-Methodological References:
-
-Johansen (1988, 1991).
-
-Osterwald-Lenum (1992).
-
-MacKinnon, Haug and Michelis (1999).
+**Methodological References:**
+* Johansen (1988, 1991)
+* Osterwald-Lenum (1992)
+* MacKinnon, Haug, and Michelis (1999)
 
 ### 3. GAAP Operational Efficiency & AI Cost-Shock Panel (`/sec-gaap-panel`)
 

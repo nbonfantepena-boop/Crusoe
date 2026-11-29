@@ -74,20 +74,3 @@ Both statistics are constructed from the ordered canonical eigenvalues, with the
 * **Numerical Validation:** Benchmarking against established econometric implementations to assess numerical stability and consistency of the estimated eigenvalues, test statistics, and cointegrating relationships.
 * **Cross-Language Validation:** Comparison of the Python and legacy R implementations under identical sample, lag, and deterministic specifications.
 
-## 5. Usage
-
-```python
-import pandas as pd
-from johansen_engine import JohansenCointegrationTest
-
-data = pd.read_csv("example_data.csv")
-variables = data[["GDP", "Consumption", "Investment"]]
-
-model = JohansenCointegrationTest(
-    data=variables,
-    lags=2,
-    model_type=3
-)
-
-results = model.fit(alpha=0.05)
-print(results)

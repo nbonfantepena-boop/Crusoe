@@ -90,7 +90,7 @@ $$
   * Dual implementations in **R** and object-oriented **Python** (`okun_law`).
 * **Applications:** Cross-country comparison of labor market flexibility and unemployment-growth responsiveness across emerging, reserve-currency, and transitional economies.
 
-### 5. The Hari Seldon Paradox: Preemptive Stagnation & Scale-Aware Obfuscation (`/seldon-paradox`)
+### 5. The Hari Seldon Paradox: Preemptive Stagnation & Scale-Aware Obfuscation (`/hari-seldon-paradox`)
 
 A continuous-time multi-agent Markov simulation evaluating the game-theoretic contradiction of prescience, arguing that probabilistic foreknowledge destabilizes environments and eliminates high-upside, non-linear innovation gains.
 

@@ -71,6 +71,6 @@ Both statistics are constructed from the ordered canonical eigenvalues, with the
 * **Available Statistical Inference:** Osterwald-Lenum (1992) 5% asymptotic critical values for Model III, covering systems containing two to four endogenous variables.
 * **Critical-Value Development:** Complete critical-value tables for all five deterministic cases, additional significance levels (1%, 10%), and MacKinnon-Haug-Michelis (1999) response-surface approximations.
 * **Rank Selection:** Automated cointegration rank selection and systematic comparison of Trace and Maximum Eigenvalue test outcomes.
-* **Numerical Validation:** Benchmarking against established econometric implementations to assess numerical stability and consistency of the estimated eigenvalues, test statistics, and cointegrating relationships.
-* **Cross-Language Validation:** Comparison of the Python and legacy R implementations under identical sample, lag, and deterministic specifications.
+* **[PENDING] Numerical Validation:** Benchmarking against established econometric implementations to assess numerical stability and consistency of the estimated eigenvalues, test statistics, and cointegrating relationships.
+* **[PENDING] Cross-Language Validation:** Comparison of the Python and legacy R implementations under identical sample, lag, and deterministic specifications.
 
